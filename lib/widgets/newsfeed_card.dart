@@ -18,7 +18,7 @@ class NewsfeedCard extends StatelessWidget {
     this.hasImage,
   });
 
-  Color? get fbPrimary => null;
+  Color? get fbPrimary => fbPrimaryColor;
 
   @override
   Widget build(BuildContext context) {
@@ -27,6 +27,9 @@ class NewsfeedCard extends StatelessWidget {
     final screenUtilFontUserNameSize = ScreenUtil().setSp(15);
     final screenUtilIconSize = ScreenUtil().setSp(15);
 
+    var image = const Image(
+  image: AssetImage('assets/images/ciena ree thane kyrell kiss.jpg'),
+);
     return Card(
       margin: EdgeInsets.all(screenUtilSp),
       child: Padding(
@@ -80,9 +83,7 @@ class NewsfeedCard extends StatelessWidget {
             ), // CustomText
             SizedBox(height: ScreenUtil().setHeight(5)),
             hasImage == true
-                ? const Image(
-  image: NetworkImage('https://flutter.github.io/assets-for-api-docs/assets/widgets/owl.jpg'),
-)
+                ? image
                 : SizedBox.shrink(),
 
             Row(

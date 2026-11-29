@@ -9,18 +9,66 @@ class NewsfeedScreen extends StatelessWidget {
     return ListView(
       children: const [
         NewsfeedCard(
-          userName: 'Steve Rogers',
-          postContent: 'I can do this all day! #AvengersAssemble',
-          date: '2 hours ago',
-          numOfLikes: 10,
-        ), // NewsfeedCard
+          userName: 'Obi-Wan Kenobi',
+          postContent: "These aren't the droids you're looking for.",
+          date: '0 BBY',
+          numOfLikes: 45,
+        ),
         NewsfeedCard(
           userName: 'Anna Kin',
-          postContent: 'fat ass owl #bird',
-          date: 'December 1, 2026',
-          numOfLikes: 30,
+          postContent: "This could be us but you're with him!",
+          date: '19 BBY',
+          numOfLikes: 66,
           hasImage: true,
-        ), // NewsfeedCard
+        ),
+        NewsfeedCard(
+          userName: 'B1 Battle Droid',
+          postContent: "Roger roger.",
+          date: '21 BBY',
+          numOfLikes: 45,
+        ),
+        NewsfeedCard(
+          userName: 'B1 Battle Droid',
+          postContent: "Roger roger.",
+          date: '21 BBY',
+          numOfLikes: 45,
+        ),
+        NewsfeedCard(
+          userName: 'B1 Battle Droid',
+          postContent: "Roger roger.",
+          date: '21 BBY',
+          numOfLikes: 45,
+        ),
+        NewsfeedCard(
+          userName: 'B1 Battle Droid',
+          postContent: "Roger roger.",
+          date: '21 BBY',
+          numOfLikes: 45,
+        ),
+        NewsfeedCard(
+          userName: 'B1 Battle Droid',
+          postContent: "Roger roger.",
+          date: '21 BBY',
+          numOfLikes: 45,
+        ),
+        NewsfeedCard(
+          userName: 'B1 Battle Droid',
+          postContent: "Roger roger.",
+          date: '21 BBY',
+          numOfLikes: 45,
+        ),
+        NewsfeedCard(
+          userName: 'B1 Battle Droid',
+          postContent: "Roger roger.",
+          date: '21 BBY',
+          numOfLikes: 45,
+        ),
+        NewsfeedCard(
+          userName: 'B1 Battle Droid',
+          postContent: "Roger roger.",
+          date: '21 BBY',
+          numOfLikes: 45,
+        ),
       ],
     ); // ListView
   }

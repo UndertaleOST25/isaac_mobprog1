@@ -1,6 +1,7 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:isaac_mobprog/constants.dart';
 import 'package:isaac_mobprog/screens/newsfeed_screen.dart';
+import 'package:isaac_mobprog/screens/notification_screen.dart';
 import 'package:isaac_mobprog/widgets/custom_text.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -22,7 +23,7 @@ class _HomeScreenState extends State<HomeScreen> {
         shadowColor: fbTextColorWhite,
         elevation: 2,
         title: CustomText(
-          text: 'Facebook',
+          text: 'The Social Network',
           fontSize: ScreenUtil().setSp(25),
           color: fbPrimaryColor,
           fontFamily: 'Klavika',
@@ -31,7 +32,7 @@ class _HomeScreenState extends State<HomeScreen> {
       ), // AppBar
       body: PageView(
         controller: _pageController,
-        children: const <Widget>[NewsfeedScreen()],
+        children: const <Widget>[NewsfeedScreen(), NotificationScreen()],
         onPageChanged: (page) {
           setState(() {
             _selectedIndex = page;
