@@ -2,6 +2,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:isaac_mobprog/constants.dart';
 import 'package:isaac_mobprog/screens/newsfeed_screen.dart';
 import 'package:isaac_mobprog/screens/notification_screen.dart';
+import 'package:isaac_mobprog/screens/profile_screen.dart';
 import 'package:isaac_mobprog/widgets/custom_text.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -32,7 +33,11 @@ class _HomeScreenState extends State<HomeScreen> {
       ), // AppBar
       body: PageView(
         controller: _pageController,
-        children: const <Widget>[NewsfeedScreen(), NotificationScreen()],
+        children: const <Widget>[
+          NewsfeedScreen(),
+          NotificationScreen(),
+          ProfileScreen(),
+        ],
         onPageChanged: (page) {
           setState(() {
             _selectedIndex = page;
@@ -50,6 +55,7 @@ class _HomeScreenState extends State<HomeScreen> {
             icon: Icon(Icons.notifications),
             label: 'Notifications',
           ), // BottomNavigationBarItem
+          BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile'),
         ],
         selectedItemColor: fbPrimaryColor,
         currentIndex: _selectedIndex,

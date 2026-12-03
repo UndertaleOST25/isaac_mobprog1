@@ -1,5 +1,4 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:isaac_mobprog/widgets/notification.dart';
 import 'package:material_ui/material_ui.dart';
 
 class NotificationScreen extends StatefulWidget {
@@ -81,5 +80,32 @@ class _NotificationScreenState extends State<NotificationScreen> {
       ), // Column
     );
     // Container
+  }
+}
+
+class NotificationWidget extends StatelessWidget {
+  const NotificationWidget({
+    super.key,
+    required this.description,
+    required this.post,
+    required this.name,
+  });
+
+  final String description;
+  final String post;
+  final String name;
+
+  @override
+  Widget build(BuildContext context) {
+    return ListTile(
+      title: Text(description),
+      subtitle: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(name),
+          Text(post),
+        ],
+      ),
+    );
   }
 }

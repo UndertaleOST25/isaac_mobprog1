@@ -2,17 +2,19 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:isaac_mobprog/widgets/custom_text.dart';
 import 'package:material_ui/material_ui.dart';
 
-class NotificationWidget extends StatelessWidget {
-  const NotificationWidget({
+class CustomInfo extends StatelessWidget {
+  const CustomInfo({
     super.key,
     required this.name,
     required this.post,
     required this.description,
+    this.avatarImage = '',
   });
 
   final String name;
   final String post;
   final String description;
+  final String avatarImage;
 
   @override
   Widget build(BuildContext context) {
